@@ -1,0 +1,114 @@
+ {*
+ margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #1a1a2e, #e94560);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  width: 450px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+h1 {
+  text-align: center;
+  color: #1a1a2e;
+  margin-bottom: 25px;
+  font-size: 1.8rem;
+}
+
+.input-section {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input {
+  flex: 1;
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  font-size: 1rem;
+}
+
+input:focus {
+  border-color: #e94560;
+  outline: none;
+}
+
+button {
+  padding: 12px 20px;
+  background-color: #e94560;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #1a1a2e;
+}
+
+ul {
+  list-style: none;
+}
+
+ul li {
+  background: #f4f4f4;
+  padding: 12px 15px;
+  margin: 8px 0;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1rem;
+  border-left: 4px solid #e94560;
+}
+
+ul li.done {
+  text-decoration: line-through;
+  color: #aaa;
+  border-left-color: #2ecc71;
+}
+
+ul li .actions {
+  display: flex;
+  gap: 8px;
+}
+
+ul li .actions button {
+  padding: 5px 10px;
+  font-size: 0.8rem;
+}
+
+.done-btn {
+  background-color: #2ecc71 !important;
+}
+
+.delete-btn {
+  background-color: #e74c3c !important;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+}
+
+#taskCount {
+  color: #666;
+  font-size: 0.9rem;
+}
